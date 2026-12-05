@@ -1,0 +1,2 @@
+All GLB files here are by Kenney (kenney.nl), CC0 1.0 Universal (public domain).
+Sources: KenneyNL Starter Kits (City Builder, Racing, Basic Scene, FPS).
